@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Gilda+Display&family=Italiana&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    font-family: Roboto;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 20px;
+    gap: 20px;
+   
+}
+
+nav{
+    position: absolute;
+    right: 20px;
+    top: 20px;
+} 
+
+ nav ul{
+    
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    
+    
+    
+}
+nav li{
+    list-style: none;
+}
+
+
+
+input{
+    width: 348px;
+    height: 40px;
+    border-radius: 1px;
+    padding: 0;
+}
+
+ .pesquisa{
+    display: flex;
+    justify-content: center;
+    align-items: center; /* alinha verticalmente */
+    border-radius: 1px;
+    border: 1px solid black;
+    width: 57px;
+    height: 42px;
+    text-align: center;
+    
+}
+.search{
+    display: flex;
+    margin: auto;
+    padding: 10px;
+    
+    
+}
+
+.video-sugestao {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;   
+    position: absolute;
+    right: 100px;
+    top: 114px;
+    
+}
+
+.visualizacao p{
+    color: black;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.txt{
+    display: flex;
+}
+section {
+    margin-left: 20%; 
+    margin-top: 50px;  
+
+}
+
+section p {
+    color: #515151;
+}
+
+.dio p{
+    color: black;
+    font-weight: 600;
+}
+
+.descricao{
+    margin-top: 20px;
+    text-align: justify;
+      
+}
+
+.thumb a{
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+ul{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 0;
+}
+
+li{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.font{
+    font-weight: 600;
+}
+
+.bot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #CC0000;
+    width: 159px;
+    height: 40px;
+    border-radius: 2px;
+    color: white;
+    
+    
+}
+
+.bot a{
+    color: white;
+}
+
+.meu-txt p{
+    color: #515151;
+    margin-left: 15px;
+    font-size: 14px;
+}
+.meu-txt h3{
+    margin-bottom:10px;
+    margin-left: 5px;
+    font-size: 15px;
+}
+
+.title p{
+      margin-bottom:10px;
+}
+
+.txt img {
+    height: 120px;
+}
